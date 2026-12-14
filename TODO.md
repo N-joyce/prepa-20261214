@@ -23,14 +23,14 @@
 | Étudiant 2 : user Git | mathieuUwU|
 | SGBD choisi (MySQL ou PostgreSQL) | SQLite |
 | Lien du dépôt Git |https://github.com/N-joyce/prepa-20261214.git |
-| Date de dernière mise à jour |14-12-2026 - 14:58|
+| Date de dernière mise à jour |14-12-2026 - 15:41|
 
 ## Avancement global
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
 | 0. Préparation |6 / 6 |
-| 1. Conception de la base | / 8 |
+| 1. Conception de la base | 6/ 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -56,13 +56,13 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | 2| Fait | |
+| [x] | Modèle conceptuel de données (MCD) dessiné | 2|fait | |
+| [x] | Modèle logique de données (MLD) rédigé | 2| fait | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | 2| Fait |plutot : depot,etudiant,moto,zone|
+| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) |1 | Fait | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | 1| Fait | depot et zone manquant|
+| [x] | Table des pannes de moto (date de début, date de fin) | 1| À faire | |
 | [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
