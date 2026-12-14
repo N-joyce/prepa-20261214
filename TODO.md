@@ -23,7 +23,7 @@
 | Étudiant 2 : user Git | mathieuUwU|
 | SGBD choisi (MySQL ou PostgreSQL) | SQLite |
 | Lien du dépôt Git |https://github.com/N-joyce/prepa-20261214.git |
-| Date de dernière mise à jour |14-12-2026 - 16:20|
+| Date de dernière mise à jour |14-12-2026 - 16:25|
 
 ## Avancement global
 
@@ -34,8 +34,8 @@
 | 2. Jeu de données de test | 6/ 6 |
 | 3. Saisie des tournées | 5/ 5 |
 | 4. Requêtes : bénéfices et rentabilité |6 / 6 |
-| 5. Pannes et disponibilité | / 5 |
-| 6. Salaire des livreurs | / 7 |
+| 5. Pannes et disponibilité | 4/ 5 |
+| 6. Salaire des livreurs | 4/ 7 |
 | 7. Application web (Flight MVC) | / 7 |
 | 8. Finalisation | / 5 |
 
@@ -109,23 +109,23 @@ Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dan
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Saisie d'une période de panne pour une moto | | À faire | |
-| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date) | | À faire | |
-| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | | À faire | |
-| [ ] | Cas testé : panne à cheval sur deux mois | | À faire | |
-| [ ] | Résultats vérifiés à la main sur un exemple | | À faire | |
+| [x] | Saisie d'une période de panne pour une moto | Joyce | Fait | `/Motos`, route `POST /pannes` ; date de fin facultative |
+| [x] | 1. Motos disponibles à une date donnée (non en panne à cette date) | Joyce | Fait | `Moto::disponibles` |
+| [x] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | Joyce | Fait | `Moto::tauxPannes`, plafonné à 100 % |
+| [ ] | Cas testé : panne à cheval sur deux mois | | À faire | Aucune panne de ce type dans les données |
+| [ ] | Résultats vérifiés à la main sur un exemple | Joyce | En cours | DEF-456 : 2 j / 25 = 8 % OK ; à refaire sur panne à cheval |
 
 ## 6. Salaire des livreurs
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Saisie du versement minimum par moto | | À faire | |
-| [ ] | Versement du jour = total des recettes de la moto pour la journée | | À faire | |
-| [ ] | Règle : 25 % du versement si versement ≥ minimum | | À faire | |
-| [ ] | Règle : 8 % du versement si versement < minimum | | À faire | |
-| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | | À faire | |
-| [ ] | Affichage du salaire journalier de chaque livreur | | À faire | |
-| [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | | À faire | |
+| [ ] | Saisie du versement minimum par moto | Joyce | En cours | Table `versement_minimum` remplie ; pas encore de formulaire |
+| [x] | Versement du jour = total des recettes de la moto pour la journée | Joyce | Fait | `Models/Salaire.php` |
+| [x] | Règle : 25 % du versement si versement ≥ minimum | Joyce | Fait | |
+| [x] | Règle : 8 % du versement si versement < minimum | Joyce | Fait | |
+| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | | À faire | Table `taux_salaire` prête, page de saisie à créer |
+| [x] | Affichage du salaire journalier de chaque livreur | Joyce | Fait | Page `/Salaire` |
+| [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | | À faire | Dépend de la page de paramétrage (historique par `date_effet`) |
 
 Indice de conception : conserver l'historique des paramètres avec une date d'application, ou enregistrer le pourcentage utilisé au moment du calcul.
 
