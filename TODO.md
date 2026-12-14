@@ -23,7 +23,7 @@
 | Étudiant 2 : user Git | mathieuUwU|
 | SGBD choisi (MySQL ou PostgreSQL) | SQLite |
 | Lien du dépôt Git |https://github.com/N-joyce/prepa-20261214.git |
-| Date de dernière mise à jour |14-12-2026 - 15:41|
+| Date de dernière mise à jour |14-12-2026 - 15:55|
 
 ## Avancement global
 
@@ -31,7 +31,7 @@
 |---|---|
 | 0. Préparation |6 / 6 |
 | 1. Conception de la base | 6/ 8 |
-| 2. Jeu de données de test | / 6 |
+| 2. Jeu de données de test | 6/ 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
@@ -71,13 +71,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
-
+| [x] | Script `insert_data.sql` créé | 1 | Fait | À lancer après create_tables.sql |
+| [x] | Au moins 4 motos et 4 livreurs | 2| Fait | |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | 1 | Fait | 8 distances |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | 2 | Fait | 111 tournées, nov. et déc. 2026 |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | 1 | Fait | Chaque livreur change de moto selon les jours |
+| [x] | Pannes insérées, dont une qui chevauche deux mois | 2 | Fait | Moto 3 : 28/11 au 03/12 |
 ## 3. Saisie des tournées
 
 | ✔ | Tâche | Qui | Statut | Remarque |
