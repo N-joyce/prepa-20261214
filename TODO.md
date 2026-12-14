@@ -23,7 +23,7 @@
 | Étudiant 2 : user Git | mathieuUwU|
 | SGBD choisi (MySQL ou PostgreSQL) | SQLite |
 | Lien du dépôt Git |https://github.com/N-joyce/prepa-20261214.git |
-| Date de dernière mise à jour |14-12-2026 - 16:05|
+| Date de dernière mise à jour |14-12-2026 - 16:20|
 
 ## Avancement global
 
@@ -33,7 +33,7 @@
 | 1. Conception de la base | 6/ 8 |
 | 2. Jeu de données de test | 6/ 6 |
 | 3. Saisie des tournées | 5/ 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
+| 4. Requêtes : bénéfices et rentabilité |6 / 6 |
 | 5. Pannes et disponibilité | / 5 |
 | 6. Salaire des livreurs | / 7 |
 | 7. Application web (Flight MVC) | / 7 |
@@ -93,13 +93,15 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | 1. Liste par jour des motos et du livreur correspondant | | À faire | |
-| [ ] | 1.a Colonne « kilomètres effectués » | | À faire | |
-| [ ] | 1.b Colonne « montant recette » | | À faire | |
-| [ ] | 1.c Colonne « montant carburant » | | À faire | |
-| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | | À faire | |
-| [ ] | 3. Total du montant bénéfice par jour | | À faire | |
-| [ ] | 4. Tournées les plus rentables par jour | | À faire | |
+| [x] | 1. Liste par jour des motos et du livreur correspondant | Joyce | Fait | `Models/Journal.php`, page `/Journal` (filtre par jour) |
+| [x] | 1.a Colonne « kilomètres effectués » | Joyce | Fait | 2 × distance (aller + retour) |
+| [x] | 1.b Colonne « montant recette » | Joyce | Fait | |
+| [x] | 1.c Colonne « montant carburant » | Joyce | Fait | |
+| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | Joyce | Fait | `Benefice::parMoto`, page `/Benefice` |
+| [x] | 3. Total du montant bénéfice par jour | Joyce | Fait | `Benefice::parJour` |
+| [x] | 4. Tournées les plus rentables par jour | Joyce | Fait | `Benefice::meilleuresTournees` (RANK par jour) |
+
+Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet. **Pas encore créé** (les requêtes sont dans `app/Models`).
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
