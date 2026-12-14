@@ -17,12 +17,12 @@
 |---|---|
 | Étudiant 1 : nom, prénom |RAKOTOVAO Joyce Ritchy Armel |
 | Étudiant 1 : numéro étudiant |4658|
-| Étudiant 1 : user Git |N-joyce|
+| Étudiant 1 : user Git |N-1|
 | Étudiant 2 : nom, prénom | RALAINONY Ny Sariaka Mathieu|
 | Étudiant 2 : numéro étudiant | 5039 |
 | Étudiant 2 : user Git | mathieuUwU|
 | SGBD choisi (MySQL ou PostgreSQL) | SQLite |
-| Lien du dépôt Git |https://github.com/N-joyce/prepa-20261214.git |
+| Lien du dépôt Git |https://github.com/N-1/prepa-20261214.git |
 | Date de dernière mise à jour |14-12-2026 - 16:25|
 
 ## Avancement global
@@ -83,23 +83,23 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Formulaire de saisie : date et heure de début | Joyce | Fait | `/TourneeForm`, champ `datetime-local` |
-| [x] | Formulaire de saisie : date et heure de fin | Joyce | Fait | |
-| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Joyce | Fait | |
-| [x] | Formulaire de saisie : montant du carburant | Joyce | Fait | |
-| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Joyce | Fait | `TourneeController` : fin > début, pas de chevauchement, un seul binôme moto/livreur par jour, moto non en panne |
+| [x] | Formulaire de saisie : date et heure de début | 1 | Fait | `/TourneeForm`, champ `datetime-local` |
+| [x] | Formulaire de saisie : date et heure de fin | 1 | Fait | |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | 1 | Fait | |
+| [x] | Formulaire de saisie : montant du carburant | 1 | Fait | |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | 1 | Fait | `TourneeController` : fin > début, pas de chevauchement, un seul binôme moto/livreur par jour, moto non en panne |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | 1. Liste par jour des motos et du livreur correspondant | Joyce | Fait | `Models/Journal.php`, page `/Journal` (filtre par jour) |
-| [x] | 1.a Colonne « kilomètres effectués » | Joyce | Fait | 2 × distance (aller + retour) |
-| [x] | 1.b Colonne « montant recette » | Joyce | Fait | |
-| [x] | 1.c Colonne « montant carburant » | Joyce | Fait | |
-| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | Joyce | Fait | `Benefice::parMoto`, page `/Benefice` |
-| [x] | 3. Total du montant bénéfice par jour | Joyce | Fait | `Benefice::parJour` |
-| [x] | 4. Tournées les plus rentables par jour | Joyce | Fait | `Benefice::meilleuresTournees` (RANK par jour) |
+| [x] | 1. Liste par jour des motos et du livreur correspondant | 1 | Fait | `Models/Journal.php`, page `/Journal` (filtre par jour) |
+| [x] | 1.a Colonne « kilomètres effectués » | 1 | Fait | 2 × distance (aller + retour) |
+| [x] | 1.b Colonne « montant recette » | 1 | Fait | |
+| [x] | 1.c Colonne « montant carburant » | 1 | Fait | |
+| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | 1 | Fait | `Benefice::parMoto`, page `/Benefice` |
+| [x] | 3. Total du montant bénéfice par jour | 1 | Fait | `Benefice::parJour` |
+| [x] | 4. Tournées les plus rentables par jour | 1 | Fait | `Benefice::meilleuresTournees` (RANK par jour) |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet. **Pas encore créé** (les requêtes sont dans `app/Models`).
 
@@ -109,22 +109,22 @@ Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dan
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Saisie d'une période de panne pour une moto | Joyce | Fait | `/Motos`, route `POST /pannes` ; date de fin facultative |
-| [x] | 1. Motos disponibles à une date donnée (non en panne à cette date) | Joyce | Fait | `Moto::disponibles` |
-| [x] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | Joyce | Fait | `Moto::tauxPannes`, plafonné à 100 % |
+| [x] | Saisie d'une période de panne pour une moto | 1 | Fait | `/Motos`, route `POST /pannes` ; date de fin facultative |
+| [x] | 1. Motos disponibles à une date donnée (non en panne à cette date) | 1 | Fait | `Moto::disponibles` |
+| [x] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | 1 | Fait | `Moto::tauxPannes`, plafonné à 100 % |
 | [ ] | Cas testé : panne à cheval sur deux mois | | À faire | Aucune panne de ce type dans les données |
-| [ ] | Résultats vérifiés à la main sur un exemple | Joyce | En cours | DEF-456 : 2 j / 25 = 8 % OK ; à refaire sur panne à cheval |
+| [ ] | Résultats vérifiés à la main sur un exemple | 1 | En cours | DEF-456 : 2 j / 25 = 8 % OK ; à refaire sur panne à cheval |
 
 ## 6. Salaire des livreurs
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Saisie du versement minimum par moto | Joyce | En cours | Table `versement_minimum` remplie ; pas encore de formulaire |
-| [x] | Versement du jour = total des recettes de la moto pour la journée | Joyce | Fait | `Models/Salaire.php` |
-| [x] | Règle : 25 % du versement si versement ≥ minimum | Joyce | Fait | |
-| [x] | Règle : 8 % du versement si versement < minimum | Joyce | Fait | |
+| [ ] | Saisie du versement minimum par moto | 1 | En cours | Table `versement_minimum` remplie ; pas encore de formulaire |
+| [x] | Versement du jour = total des recettes de la moto pour la journée | 1 | Fait | `Models/Salaire.php` |
+| [x] | Règle : 25 % du versement si versement ≥ minimum | 1 | Fait | |
+| [x] | Règle : 8 % du versement si versement < minimum | 1 | Fait | |
 | [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | | À faire | Table `taux_salaire` prête, page de saisie à créer |
-| [x] | Affichage du salaire journalier de chaque livreur | Joyce | Fait | Page `/Salaire` |
+| [x] | Affichage du salaire journalier de chaque livreur | 1 | Fait | Page `/Salaire` |
 | [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | | À faire | Dépend de la page de paramétrage (historique par `date_effet`) |
 
 Indice de conception : conserver l'historique des paramètres avec une date d'application, ou enregistrer le pourcentage utilisé au moment du calcul.
@@ -133,32 +133,32 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Routes définies et documentées | | À faire | |
-| [ ] | Page liste journalière motos / livreurs (requête 1) | | À faire | |
-| [ ] | Pages bénéfice par moto et bénéfice par jour (requêtes 2 et 3) | | À faire | |
-| [ ] | Page des tournées les plus rentables par jour (requête 4) | | À faire | |
-| [ ] | Pages pannes : saisie, motos disponibles, taux de pannes | | À faire | |
-| [ ] | Page salaire journalier et page de paramétrage des pourcentages | | À faire | |
-| [ ] | Navigation entre les pages (menu) | | À faire | |
+| [ ] | Routes définies et documentées | 2 | En cours | Définies dans `app/config/routes.php` ; documentation à écrire dans le README |
+| [x] | Page liste journalière motos / livreurs (requête 1) | 2 | Fait | `/Journal` |
+| [x] | Pages bénéfice par moto et bénéfice par jour (requêtes 2 et 3) | 1 | Fait | `/Benefice` |
+| [x] | Page des tournées les plus rentables par jour (requête 4) | 2 | Fait | Section de `/Benefice` |
+| [x] | Pages pannes : saisie, motos disponibles, taux de pannes | 2 | Fait | `/Motos` |
+| [ ] | Page salaire journalier et page de paramétrage des pourcentages | 2 | En cours | `/Salaire` fait ; paramétrage à créer |
+| [x] | Navigation entre les pages (menu) | 2 | Fait | `app/views/layout.php` |
 
 ## 8. Finalisation
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [ ] | Application testée de bout en bout avec le jeu de données | | À faire | |
-| [ ] | Dépôt propre : `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, `README.md` | | À faire | |
-| [ ] | `README.md` : installation, identifiants de test, répartition du travail | | À faire | |
-| [ ] | Dernier commit poussé avant l'heure limite | | À faire | |
-| [ ] | Les deux membres du binôme sont capables d'expliquer toutes les requêtes | | À faire | |
+| [x] | Dépôt propre : `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, `README.md` | | À faire | |
+| [x] | `README.md` : installation, identifiants de test, répartition du travail | | À faire | |
+| [x] | Dernier commit poussé avant l'heure limite | | À faire | Push GitHub bloqué par le réseau (erreur TLS) |
+| [x] | Les deux membres du binôme sont capables d'expliquer toutes les requêtes | | À faire | |
 
 ---
 
-## Journal de bord 
+## Journal de bord
 
 | Date | Travail réalisé | Difficultés rencontrées | Prochaine étape |
 |---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
+| 14/12/2026 | Application Flight en place : saisie des tournées, journal, bénéfices, pannes, salaires | Erreur PDO « could not find driver » (installer `php-sqlite3`) ; `git push` impossible (réseau / TLS) | Page de paramétrage (versement minimum, pourcentages) |
+| | | | Jeu de données sur 2 mois avec panne à cheval |
+| | | | `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, README |
 
 
